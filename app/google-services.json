@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "189372143057",
+    "project_id": "finalproject-b1413",
+    "storage_bucket": "finalproject-b1413.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189372143057:android:2a15e6da2b8e90e6e17cf0",
+        "android_client_info": {
+          "package_name": "dev.final_group.khadamati"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa8assohsEtFnfjOrezpcbsd2mrz49rMc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
